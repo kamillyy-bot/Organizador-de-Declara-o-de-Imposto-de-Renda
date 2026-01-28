@@ -27,7 +27,7 @@ O diferencial do projeto é a **Experiência do Usuário (UX)**, fugindo do visu
 
 ## 🚀 Como Usar
 
-1.  Faça o download do arquivo `.xlsm` (Habilitado para Macro) neste repositório.
+1.  Faça o download do arquivo [`Organizador_IRPF.xlsm`](./Organizador_IRPF.xlsm) neste repositório.
 2.  Ao abrir o Excel, certifique-se de **Habilitar Macros** nas configurações de segurança para que a interface funcione corretamente.
 3.  Navegue pelo menu lateral para preencher seus dados, cadastrar dependentes e lançar seus informes.
 
